@@ -1,1 +1,2 @@
-print("Hola mundox")
+print("Hola mundo")
+print("Esta clase está aburrida")
